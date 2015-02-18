@@ -1,1 +1,1 @@
-//= require_tree ./app/guides
+//= require ./toc.js
